@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Gambo Cosmos Wulime</title>
+    <meta name="description" content="Enterprise automation systems and websites built by Gambo Cosmos Wulime — Google Apps Script platforms, custom sites and WordPress management.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="progress-bar"></div>
+
+    <nav class="site-nav">
+        <div class="container">
+            <a class="logo" href="index.html">GCW<span>.</span></a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a class="btn" href="#contact">Get in Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-head">
+        <div class="container">
+            <p class="crumbs" data-reveal><a href="index.html">Home</a> / Projects</p>
+            <h1 data-split>Things I've built</h1>
+            <p data-reveal style="--reveal-delay:400ms">
+                Five enterprise automation systems, custom websites, and WordPress sites
+                across corporate, healthcare and e-commerce clients.
+            </p>
+            <p data-reveal style="--reveal-delay:520ms; font-size:0.9rem; color:var(--text-faint); margin-top:1rem">
+                All systems here were built with AI assistance —
+                <a href="about.html#build" style="color:var(--accent-soft)">how that works</a>.
+            </p>
+        </div>
+    </header>
+
+    <section style="padding-top:1rem">
+        <div class="container">
+
+            <div class="filters" data-reveal>
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="automation">Automation systems</button>
+                <button class="filter" data-filter="custom">Custom builds</button>
+                <button class="filter" data-filter="wordpress">WordPress</button>
+            </div>
+
+            <div class="grid grid-3" id="project-grid" data-stagger="110">
+
+                <!-- ===== Automation systems ===== -->
+                <!-- TODO: swap thumb-ph for real screenshots once captured -->
+                <a class="project" href="#" data-cat="automation" data-reveal>
+                    <div class="thumb thumb-ph">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    </div>
+                    <div class="body">
+                        <h3>Master Task Tracker</h3>
+                        <p>Enterprise workflow platform. Assigns and tracks tasks, fires
+                           automated reminders, and lets staff update task status securely
+                           from inside an email — no login required.</p>
+                        <div class="tags">
+                            <span class="tag">Apps Script</span><span class="tag">Slack API</span>
+                            <span class="tag">Gmail</span><span class="tag">Sheets</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project" href="#" data-cat="automation" data-reveal>
+                    <div class="thumb"><img src="images/sys-projecthub.png" alt="Project Hub dashboard"></div>
+                    <div class="body">
+                        <h3>Project Hub <span class="live">Live</span></h3>
+                        <p>Full web application running in production — projects, tasks,
+                           timesheets, leave, hand-offs, directory and performance in one
+                           platform, with dashboard reporting and email plus Slack
+                           notifications.</p>
+                        <div class="tags">
+                            <span class="tag">Web App</span><span class="tag">Dashboards</span>
+                            <span class="tag">HR &amp; Projects</span><span class="tag">Slack API</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project" href="#" data-cat="automation" data-reveal>
+                    <div class="thumb"><img src="images/sys-inventory.png" alt="Inventory and order tracking dashboard (client figures redacted)"></div>
+                    <div class="body">
+                        <h3>Inventory &amp; Order Tracking</h3>
+                        <p>Purchase orders, sales orders, delivery notes, invoices and
+                           packing lists in one system — with role-based access, a
+                           multi-step approvals inbox, email notifications and reporting.
+                           <em>Client figures redacted.</em></p>
+                        <div class="tags">
+                            <span class="tag">Apps Script</span><span class="tag">RBAC</span>
+                            <span class="tag">Workflows</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project" href="#" data-cat="automation" data-reveal>
+                    <div class="thumb"><img src="images/sys-ticketing.png" alt="P3A Support Desk ticketing dashboard"></div>
+                    <div class="body">
+                        <h3>Enterprise Ticketing System</h3>
+                        <p>Internal helpdesk handling ticket creation, assignment, SLA
+                           breach tracking and escalation — with a knowledge base,
+                           reporting dashboard and email notifications.</p>
+                        <div class="tags">
+                            <span class="tag">Apps Script</span><span class="tag">Helpdesk</span>
+                            <span class="tag">Reporting</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project" href="https://citadelnutritionconsult.com" target="_blank" rel="noopener" data-cat="automation" data-reveal>
+                    <div class="thumb"><img src="images/sys-booking.png" alt="Citadel Nutrition Consult booking flow"></div>
+                    <div class="body">
+                        <h3>Client Booking System</h3>
+                        <p>Online booking and appointment scheduling for Citadel Nutrition
+                           Consult's dietitian sessions, with Paystack handling payment
+                           at the point of booking.</p>
+                        <div class="tags">
+                            <span class="tag">Paystack</span><span class="tag">JavaScript</span>
+                            <span class="tag">Scheduling</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- ===== Custom builds ===== -->
+                <a class="project" href="https://alvapartners.com.ng" target="_blank" rel="noopener" data-cat="custom" data-reveal>
+                    <div class="thumb"><img src="images/site-alva.png" alt="ALVA Partners website"></div>
+                    <div class="body">
+                        <h3>ALVA Partners <span class="live">Live</span></h3>
+                        <p>Corporate site for a consulting, project management and training
+                           firm — and an official NASENI Devfrontier partner. Designed and
+                           built from scratch: no theme, no page builder.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span><span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="project" href="#" data-cat="custom" data-reveal>
+                    <div class="thumb"><img src="images/site-adwol.png" alt="ADWOL redesign"></div>
+                    <div class="body">
+                        <h3>ADWOL <span class="wip">In development</span></h3>
+                        <p>Full redesign for an investment, consulting, construction and
+                           oil &amp; gas firm — rebuilding the information architecture
+                           and front end from the ground up.</p>
+                        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Restructure</span></div>
+                    </div>
+                </a>
+
+                <!-- ===== WordPress ===== -->
+                <a class="project" href="https://cncsmartfood.com" target="_blank" rel="noopener" data-cat="wordpress" data-reveal>
+                    <div class="thumb"><img src="images/site-smartfood.png" alt="CNC Smart Food storefront"></div>
+                    <div class="body">
+                        <h3>CNC Smart Food <span class="live">Live</span></h3>
+                        <p>E-commerce storefront for minimally processed health foods —
+                           product catalogue, cart, checkout and ongoing store administration.</p>
+                        <div class="tags"><span class="tag">WordPress</span><span class="tag">E-commerce</span></div>
+                    </div>
+                </a>
+
+                <a class="project" href="https://citadelnutritionconsult.com" target="_blank" rel="noopener" data-cat="wordpress" data-reveal>
+                    <div class="thumb"><img src="images/site-cnc.png" alt="Citadel Nutrition Consult website"></div>
+                    <div class="body">
+                        <h3>Citadel Nutrition Consult <span class="live">Live</span></h3>
+                        <p>Healthcare practice site covering weight loss and diabetes
+                           management, maintained alongside the custom booking system.</p>
+                        <div class="tags"><span class="tag">WordPress</span><span class="tag">Healthcare</span></div>
+                    </div>
+                </a>
+
+                <a class="project" href="https://dietitianmichelle.com" target="_blank" rel="noopener" data-cat="wordpress" data-reveal>
+                    <div class="thumb"><img src="images/site-michelle.png" alt="Dietitian Michelle website"></div>
+                    <div class="body">
+                        <h3>Dietitian Michelle <span class="live">Live</span></h3>
+                        <p>Personal practice site for a registered dietitian — appointment
+                           booking, diet courses, an affiliate programme and a blog.</p>
+                        <div class="tags"><span class="tag">WordPress</span><span class="tag">Booking</span></div>
+                    </div>
+                </a>
+
+                <a class="project" href="https://avion.com.ng" target="_blank" rel="noopener" data-cat="wordpress" data-reveal>
+                    <div class="thumb"><img src="images/site-avion.png" alt="Avion Partners Limited website"></div>
+                    <div class="body">
+                        <h3>Avion Partners <span class="live">Live</span></h3>
+                        <p>Corporate business services site — company overview, services
+                           and certifications, with ongoing content management.</p>
+                        <div class="tags"><span class="tag">WordPress</span><span class="tag">Corporate</span></div>
+                    </div>
+                </a>
+
+                <a class="project" href="https://poleglobalmarketing.co" target="_blank" rel="noopener" data-cat="wordpress" data-reveal>
+                    <div class="thumb"><img src="images/site-poleglobal.png" alt="Pole Global Marketing website"></div>
+                    <div class="body">
+                        <h3>Pole Global Marketing <span class="live">Live</span></h3>
+                        <p>Corporate site for an e-learning provider delivering Blackboard
+                           LMS solutions to Nigerian institutions — content management,
+                           news, projects and a resource centre.</p>
+                        <div class="tags"><span class="tag">WordPress</span><span class="tag">E-learning</span></div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ GITHUB ============ -->
+    <section style="padding-top:1rem; padding-bottom:2rem">
+        <div class="container">
+            <div class="gh-band" data-reveal>
+                <svg class="gh-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+
+                <div class="gh-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+                </div>
+
+                <div class="gh-text">
+                    <h3>The code lives on GitHub</h3>
+                    <p>Source for several of these builds — plus work still in progress —
+                       sits in my repositories. Have a look at how it's put together.</p>
+                </div>
+
+                <a class="btn" href="https://github.com/sbachgambo" target="_blank" rel="noopener">
+                    github.com/sbachgambo <span class="arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="padding-top:0">
+        <div class="container">
+            <div class="cta" data-reveal="zoom">
+                <span class="section-label">Contact</span>
+                <h2>Yours could be next</h2>
+                <p>Tell me which process is eating your team's week and I'll tell you
+                   how I'd automate it.</p>
+                <a class="btn" href="mailto:talktogambocosmos@gmail.com">talktogambocosmos@gmail.com <span class="arrow">→</span></a>
+                <p style="margin-top:1.5rem; font-size:0.92rem">
+                    Or call <a href="tel:+2349032566744" style="color:var(--accent-soft)">+234 903 256 6744</a>
+                    · Abuja, FCT, Nigeria
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="muted">© <span id="year">2026</span> Gambo Cosmos Wulime. Built by hand.</p>
+            <div class="foot-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="experience.html">Experience</a>
+                <a href="education.html">Education</a>
+                <a href="https://github.com/sbachgambo" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

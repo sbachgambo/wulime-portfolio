@@ -1,0 +1,32 @@
+# Raw screenshots, kept local only.
+#
+# These are the untouched captures. They still contain the browser chrome and,
+# in some cases, information that must not be published: inventory.png carries
+# a client's real sales, profit and margin figures, and several show live
+# internal or Apps Script URLs.
+#
+# The published versions in images/ are the cropped and redacted ones —
+# site-*.png and sys-*.png. Only those are committed.
+#
+# Do not remove these entries without re-checking each file first. Anything
+# committed here stays in git history even after a later deletion.
+images/Adwol.png
+images/Alva.png
+images/Avion.png
+images/Michelle.png
+images/booking.png
+images/cnc.png
+images/inventory.png
+images/poleglobal.png
+images/projecthub.png
+images/smartfood.png
+images/ticketsystem.png
+
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/
