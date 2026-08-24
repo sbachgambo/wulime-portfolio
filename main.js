@@ -48,6 +48,16 @@
                 document.body.style.overflow = '';
             }
         });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && links.classList.contains('open')) {
+                links.classList.remove('open');
+                toggle.classList.remove('open');
+                toggle.setAttribute('aria-expanded', 'false');
+                document.body.style.overflow = '';
+                toggle.focus();
+            }
+        });
     }
 
     /* ---------- Nav: mark the current page ---------- */

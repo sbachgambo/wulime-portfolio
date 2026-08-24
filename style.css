@@ -164,9 +164,15 @@ ul {
 }
 .is-visible .split-word { transform: translateY(0); }
 
-/* Page-load fade so navigation between pages feels continuous */
+/* Page-load fade so navigation between pages feels continuous.
+   No fill-mode: with 'both'/'forwards', a finished animation on `transform`
+   leaves the computed value as a resolved matrix (not the keyword `none`),
+   which makes body a containing block for every position:fixed descendant —
+   including the full-screen mobile nav overlay — sizing it against the
+   page's full scroll height instead of the viewport. Letting the animation
+   end normally reverts transform to the real `none`. */
 body {
-    animation: page-in 0.7s var(--ease) both;
+    animation: page-in 0.7s var(--ease);
 }
 @keyframes page-in {
     from { opacity: 0; transform: translateY(10px); }
@@ -1413,10 +1419,11 @@ footer .muted { font-size: 0.88rem; }
     .stats  { grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (max-width: 760px) {
-    .container { padding-inline: 1.25rem; }
-    section { padding-block: 4.5rem; }
-
+/* Nav collapses to the hamburger well before the link row + CTA button
+   would wrap inside the desktop layout (~830px needed) — this threshold
+   is deliberately wider than the 760px content breakpoint below so there
+   is no dead zone where the full nav overflows on tablet-portrait widths. */
+@media (max-width: 880px) {
     .nav-toggle { display: flex; }
 
     .nav-links {
@@ -1440,6 +1447,11 @@ footer .muted { font-size: 0.88rem; }
         transition: opacity 0.5s var(--ease) var(--d, 0ms),
                     transform 0.5s var(--ease) var(--d, 0ms);
     }
+}
+
+@media (max-width: 760px) {
+    .container { padding-inline: 1.25rem; }
+    section { padding-block: 4.5rem; }
 
     .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
     footer .container { flex-direction: column; text-align: center; }
