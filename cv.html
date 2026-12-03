@@ -5,53 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CV — Gambo Cosmos Wulime</title>
     <meta name="description" content="Curriculum vitae of Gambo Cosmos Wulime — Development, Operations &amp; ICT Professional, Business Process Automation Specialist and Personal Development Coach.">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1815'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-style='italic' font-size='21' text-anchor='middle' fill='%23e08a5e'%3Eg%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
-    <div class="progress-bar"></div>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <nav class="site-nav">
-        <div class="container">
-            <a class="logo" href="index.html">GCW<span>.</span></a>
-            <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="experience.html">Experience</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="education.html">Education</a></li>
-                <li><a href="cv.html">CV</a></li>
-                <li><a class="btn" href="index.html#contact">Get in Touch</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <header class="page-head no-print">
-        <div class="container">
-            <p class="crumbs"><a href="index.html">Home</a> / CV</p>
-            <h1>Curriculum Vitae</h1>
-            <p>The full record — read it here, or save it as a PDF.</p>
-
-            <div class="hero-actions" style="justify-content:center; margin-top:2rem">
-                <button class="btn" id="download-cv" type="button">
-                    Download as PDF <span class="arrow">↓</span>
-                </button>
-                <a class="btn btn-ghost" href="mailto:talktogambocosmos@gmail.com">Email me instead</a>
-            </div>
-            <p style="font-size:0.85rem; color:var(--text-faint); margin-top:1rem">
-                Opens your print dialog — choose “Save as PDF” as the destination.
-            </p>
+    <header class="nav">
+        <div class="wrap nav-inner">
+            <a class="brand" href="index.html">Gambo Cosmos Wulime</a>
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><span></span><span></span></button>
+            <nav class="nav-menu" id="nav-menu" aria-label="Primary">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="cv.html" aria-current="page">CV</a></li>
+                </ul>
+                <a class="nav-cta" href="#contact">Get in touch</a>
+            </nav>
         </div>
     </header>
 
-    <main>
-        <section style="padding-top:0">
-            <div class="container">
+    <main id="main">
+        <header class="page-head no-print">
+            <div class="wrap">
+                <p class="eyebrow"><a href="index.html">Home</a> <span>/</span> <span class="n">CV</span></p>
+                <h1>Curriculum <em>vitae</em></h1>
+                <p class="lead">The full record — read it here, or save it as a PDF.</p>
+                <div class="actions" style="margin-top:2rem">
+                    <button class="btn" type="button" data-print>Download as PDF <span class="arr" aria-hidden="true">↓</span></button>
+                    <a class="btn btn-line" href="mailto:talktogambocosmos@gmail.com">Email me instead</a>
+                </div>
+                <p class="print-hint">Opens your print dialog — choose “Save as PDF” as the destination.</p>
+            </div>
+        </header>
+
+        <section class="section tight-top">
+            <div class="wrap">
                 <article class="cv-sheet">
 
                     <!-- ===== HEADER ===== -->
@@ -62,39 +60,41 @@
                             Automation Specialist · IT Support Analyst · Trainer ·
                             Lifestyle &amp; Personal Development Coach
                         </p>
-                        <div class="cv-contact">
+                        <p class="cv-contact">
                             <span>Abuja, FCT, Nigeria</span>
-                            <span><a href="tel:+2349032566744">+234 903 256 6744</a></span>
-                            <span><a href="mailto:talktogambocosmos@gmail.com">talktogambocosmos@gmail.com</a></span>
-                            <span><a href="https://github.com/sbachgambo" target="_blank" rel="noopener">github.com/sbachgambo</a></span>
-                            <span><a href="https://www.linkedin.com/in/cosmos-wulime-84ba32373" target="_blank" rel="noopener">linkedin.com/in/cosmos-wulime</a></span>
-                        </div>
+                            <a href="tel:+2349032566744">+234 903 256 6744</a>
+                            <a href="mailto:talktogambocosmos@gmail.com">talktogambocosmos@gmail.com</a>
+                            <a href="https://github.com/sbachgambo" target="_blank" rel="noopener">github.com/sbachgambo</a>
+                            <a href="https://www.linkedin.com/in/cosmos-wulime-84ba32373" target="_blank" rel="noopener">linkedin.com/in/cosmos-wulime</a>
+                        </p>
                     </header>
 
                     <!-- ===== PROFILE ===== -->
                     <section class="cv-section">
-                        <h2>Professional Profile</h2>
-                        <p style="color:var(--text-dim); font-size:0.95rem">
-                            Analytical and results-oriented Development, Operations and ICT
-                            professional with multidisciplinary experience across programme
-                            implementation, enterprise ICT support, business process automation,
-                            operations management, software development and capacity building.
-                            Trainer under the GIZ Agricultural Finance Programme (2021–2025),
-                            reaching over 1,000 rural farmers across Plateau State. Currently
-                            IT Support Analyst at P3A, supporting Blackboard Learn LMS
-                            implementation across more than 50 tertiary institutions while
-                            building internal automation systems that improve organisational
-                            efficiency, accountability and reporting. Also a Lifestyle and
-                            Personal Development Coach, convening a platform focused on
-                            practical personal growth.
-                        </p>
+                        <h2>Profile</h2>
+                        <div class="cv-body">
+                            <p>
+                                Analytical and results-oriented Development, Operations and ICT
+                                professional with multidisciplinary experience across programme
+                                implementation, enterprise ICT support, business process automation,
+                                operations management, software development and capacity building.
+                                Trainer under the GIZ Agricultural Finance Programme (2021–2025),
+                                reaching over 1,000 rural farmers across Plateau State. Currently
+                                IT Support Analyst at P3A, supporting Blackboard Learn LMS
+                                implementation across more than 50 tertiary institutions while
+                                building internal automation systems that improve organisational
+                                efficiency, accountability and reporting. Also a Lifestyle and
+                                Personal Development Coach, convening a platform focused on
+                                practical personal growth.
+                            </p>
+                        </div>
                     </section>
 
                     <!-- ===== HIGHLIGHTS ===== -->
                     <section class="cv-section">
-                        <h2>Career Highlights</h2>
-                        <div class="cv-entry">
-                            <ul>
+                        <h2>Career highlights</h2>
+                        <div class="cv-body">
+                            <ul class="bullets">
                                 <li>Trained <strong>over 1,000 rural farmers</strong> under the GIZ Agricultural Finance Programme.</li>
                                 <li>Supported Blackboard Learn LMS implementation across <strong>50+ tertiary institutions</strong>.</li>
                                 <li>Designed and built <strong>five enterprise automation systems</strong>, reducing manual work and dependence on third-party software.</li>
@@ -107,191 +107,190 @@
 
                     <!-- ===== EXPERIENCE ===== -->
                     <section class="cv-section">
-                        <h2>Professional Experience</h2>
-
-                        <div class="cv-entry">
-                            <div class="cv-entry-top">
-                                <h3>IT Support Analyst</h3>
-                                <span class="cv-date">January 2026 — Present</span>
+                        <h2>Experience</h2>
+                        <div class="cv-body">
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <h3>IT Support Analyst</h3>
+                                    <span class="cv-date">Jan 2026 — Present</span>
+                                </div>
+                                <p class="cv-org">P3A · Abuja, Nigeria</p>
+                                <ul class="bullets">
+                                    <li>Support Blackboard Learn implementation, user provisioning and troubleshooting for 50+ tertiary institutions.</li>
+                                    <li>Support REST API implementation and testing using Postman.</li>
+                                    <li>Develop internal business automation systems improving workflow efficiency and operational reporting.</li>
+                                    <li>Prepare technical documentation and maintain system and operational records.</li>
+                                    <li>Resolve issues across departments and collaborate with Operations on workflow improvement.</li>
+                                </ul>
                             </div>
-                            <p class="cv-org">P3A · Abuja, Nigeria</p>
-                            <ul>
-                                <li>Support Blackboard Learn implementation, user provisioning and troubleshooting for 50+ tertiary institutions.</li>
-                                <li>Support REST API implementation and testing using Postman.</li>
-                                <li>Develop internal business automation systems improving workflow efficiency and operational reporting.</li>
-                                <li>Prepare technical documentation and maintain system and operational records.</li>
-                                <li>Resolve issues across departments and collaborate with Operations on workflow improvement.</li>
-                            </ul>
-                        </div>
 
-                        <div class="cv-entry">
-                            <div class="cv-entry-top">
-                                <h3>Operations Analyst</h3>
-                                <span class="cv-date">July 2025 — December 2025</span>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <h3>Operations Analyst</h3>
+                                    <span class="cv-date">Jul 2025 — Dec 2025</span>
+                                </div>
+                                <p class="cv-org">P3A · Abuja, Nigeria</p>
+                                <ul class="bullets">
+                                    <li>Prepared operational reports and maintained operational records.</li>
+                                    <li>Tracked project activities and supported implementation monitoring.</li>
+                                    <li>Coordinated logistics and administration, liaising across departments.</li>
+                                    <li>Supported workflow improvement initiatives that later became automated systems.</li>
+                                </ul>
                             </div>
-                            <p class="cv-org">P3A · Abuja, Nigeria</p>
-                            <ul>
-                                <li>Prepared operational reports and maintained operational records.</li>
-                                <li>Tracked project activities and supported implementation monitoring.</li>
-                                <li>Coordinated logistics and administration, liaising across departments.</li>
-                                <li>Supported workflow improvement initiatives that later became automated systems.</li>
-                            </ul>
-                        </div>
 
-                        <div class="cv-entry">
-                            <div class="cv-entry-top">
-                                <h3>Trainer</h3>
-                                <span class="cv-date">2021 — 2025</span>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <h3>Trainer</h3>
+                                    <span class="cv-date">2021 — 2025</span>
+                                </div>
+                                <p class="cv-org">GIZ Agricultural Finance Programme · Plateau State, Nigeria</p>
+                                <ul class="bullets">
+                                    <li>Delivered the Making Agriculture a Business (MAT) and Farmers Financial Cycle (FFC) curricula.</li>
+                                    <li>Trained over 1,000 rural farmers, working primarily as part of a two-person facilitation team.</li>
+                                    <li>Covered Pankshin, Mangu, Bokkos, Shendam, Langtang North, Langtang South, Mikang, Barkin Ladi and Jos South LGAs.</li>
+                                </ul>
                             </div>
-                            <p class="cv-org">GIZ Agricultural Finance Programme · Plateau State, Nigeria</p>
-                            <ul>
-                                <li>Delivered the Making Agriculture a Business (MAT) and Farmers Financial Cycle (FFC) curricula.</li>
-                                <li>Trained over 1,000 rural farmers, working primarily as part of a two-person facilitation team.</li>
-                                <li>Covered Pankshin, Mangu, Bokkos, Shendam, Langtang North, Langtang South, Mikang, Barkin Ladi and Jos South LGAs.</li>
-                            </ul>
-                        </div>
 
-                        <div class="cv-entry">
-                            <div class="cv-entry-top">
-                                <h3>Lifestyle &amp; Personal Development Coach</h3>
-                                <span class="cv-date">Ongoing</span>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <h3>Lifestyle &amp; Personal Development Coach</h3>
+                                    <span class="cv-date">Ongoing</span>
+                                </div>
+                                <p class="cv-org">Personal Development For All — Convener</p>
+                                <ul class="bullets">
+                                    <li>Convene and lead a personal development platform focused on practical lifestyle and personal growth.</li>
+                                    <li>Design and deliver coaching sessions and personal development content.</li>
+                                </ul>
                             </div>
-                            <p class="cv-org">Personal Development For All — Convener</p>
-                            <ul>
-                                <li>Convene and lead a personal development platform focused on practical lifestyle and personal growth.</li>
-                                <li>Design and deliver coaching sessions and personal development content.</li>
-                            </ul>
-                        </div>
 
-                        <div class="cv-entry">
-                            <div class="cv-entry-top">
-                                <h3>ICT Support &amp; Digital Communications</h3>
-                                <span class="cv-date">Ongoing</span>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <h3>ICT Support &amp; Digital Communications</h3>
+                                    <span class="cv-date">Ongoing</span>
+                                </div>
+                                <p class="cv-org">Citadel Nutrition Consult</p>
+                                <ul class="bullets">
+                                    <li>Provide ICT support and manage digital platforms and website content.</li>
+                                    <li>Coordinate digital communications and support online client systems.</li>
+                                    <li>Built and maintain the client booking system with Paystack payment integration.</li>
+                                </ul>
                             </div>
-                            <p class="cv-org">Citadel Nutrition Consult</p>
-                            <ul>
-                                <li>Provide ICT support and manage digital platforms and website content.</li>
-                                <li>Coordinate digital communications and support online client systems.</li>
-                                <li>Built and maintain the client booking system with Paystack payment integration.</li>
-                            </ul>
-                        </div>
 
-                        <div class="cv-entry">
-                            <div class="cv-entry-top">
-                                <h3>ICT Manager / Instructor</h3>
-                                <span class="cv-date">Dates to be confirmed</span>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <h3>ICT Manager / Instructor</h3>
+                                    <span class="cv-date">Dates to be confirmed</span>
+                                </div>
+                                <p class="cv-org">3Ms Multidynamic Computer Training Centre</p>
+                                <ul class="bullets">
+                                    <li>Delivered ICT training and managed computer laboratory activities.</li>
+                                    <li>Supported computer maintenance and assisted students with practical ICT skills.</li>
+                                </ul>
                             </div>
-                            <p class="cv-org">3Ms Multidynamic Computer Training Centre</p>
-                            <ul>
-                                <li>Delivered ICT training and managed computer laboratory activities.</li>
-                                <li>Supported computer maintenance and assisted students with practical ICT skills.</li>
-                            </ul>
-                        </div>
 
-                        <div class="cv-entry">
-                            <div class="cv-entry-top">
-                                <h3>ICT Instructor &amp; Computer Maintenance Officer</h3>
-                                <span class="cv-date">Dates to be confirmed</span>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <h3>ICT Instructor &amp; Computer Maintenance Officer</h3>
+                                    <span class="cv-date">Dates to be confirmed</span>
+                                </div>
+                                <p class="cv-org">University of Jos Information Technology Institute</p>
+                                <ul class="bullets">
+                                    <li>Delivered ICT instruction and assisted students with practical computer applications.</li>
+                                    <li>Supported computer maintenance and maintained laboratory equipment.</li>
+                                </ul>
                             </div>
-                            <p class="cv-org">University of Jos Information Technology Institute</p>
-                            <ul>
-                                <li>Delivered ICT instruction and assisted students with practical computer applications.</li>
-                                <li>Supported computer maintenance and maintained laboratory equipment.</li>
-                            </ul>
                         </div>
                     </section>
 
                     <!-- ===== SYSTEMS ===== -->
                     <section class="cv-section">
-                        <h2>Software Solutions Developed</h2>
-
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Master Task Tracker</h3></div>
-                            <p>Enterprise workflow automation platform — task assignment and tracking,
-                               automated reminders, Slack integration and secure task status updates
-                               performed directly from email. Google Apps Script, JavaScript, HTML, CSS,
-                               Google Sheets, Gmail Services, Slack API.</p>
+                        <h2>Software developed</h2>
+                        <div class="cv-body">
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Master Task Tracker</h3></div>
+                                <p>Enterprise workflow automation platform — task assignment and tracking,
+                                   automated reminders, Slack integration and secure task status updates
+                                   performed directly from email. Google Apps Script, JavaScript, HTML, CSS,
+                                   Google Sheets, Gmail Services, Slack API.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Project Hub</h3><span class="cv-date">Live</span></div>
+                                <p>Production web application covering project management, team management,
+                                   HR, timesheets, leave and hand-offs, with activity tracking, dashboard
+                                   reporting and email plus Slack notifications.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Inventory &amp; Order Tracking System</h3></div>
+                                <p>Enterprise inventory and order solution — purchase orders, sales orders,
+                                   delivery notes, invoices and packing lists, with role-based access,
+                                   multi-step approval workflow, email notifications and reporting.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Enterprise Ticketing System</h3></div>
+                                <p>Internal helpdesk platform — ticket management and assignment, workflow
+                                   tracking, SLA breach monitoring, escalation, knowledge base and a
+                                   reporting dashboard with email notifications.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Client Booking System</h3><span class="cv-date">Live</span></div>
+                                <p>Online booking and appointment scheduling for Citadel Nutrition Consult's
+                                   dietitian sessions, with Paystack payment integration.</p>
+                            </div>
+                            <p class="cv-note">
+                                All systems built with AI-assisted development (ChatGPT, Claude Code, DeepSeek);
+                                requirements, process design, testing, deployment and user training carried out personally.
+                            </p>
                         </div>
-
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Project Hub</h3><span class="cv-date">Live</span></div>
-                            <p>Production web application covering project management, team management,
-                               HR, timesheets, leave and hand-offs, with activity tracking, dashboard
-                               reporting and email plus Slack notifications.</p>
-                        </div>
-
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Inventory &amp; Order Tracking System</h3></div>
-                            <p>Enterprise inventory and order solution — purchase orders, sales orders,
-                               delivery notes, invoices and packing lists, with role-based access,
-                               multi-step approval workflow, email notifications and reporting.</p>
-                        </div>
-
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Enterprise Ticketing System</h3></div>
-                            <p>Internal helpdesk platform — ticket management and assignment, workflow
-                               tracking, SLA breach monitoring, escalation, knowledge base and a
-                               reporting dashboard with email notifications.</p>
-                        </div>
-
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Client Booking System</h3><span class="cv-date">Live</span></div>
-                            <p>Online booking and appointment scheduling for Citadel Nutrition Consult's
-                               dietitian sessions, with Paystack payment integration.</p>
-                        </div>
-
-                        <p style="font-size:0.86rem; color:var(--text-faint); margin-top:0.8rem">
-                            All systems built with AI-assisted development (ChatGPT, Claude Code, DeepSeek);
-                            requirements, process design, testing, deployment and user training carried out personally.
-                        </p>
                     </section>
 
                     <!-- ===== WEBSITES ===== -->
                     <section class="cv-section">
-                        <h2>Website Development &amp; Management</h2>
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Custom development</h3></div>
-                            <p><strong>ALVA Partners</strong> (alvapartners.com.ng) — designed and built in
-                               HTML, CSS and JavaScript. <strong>ADWOL</strong> — full redesign and
-                               restructure, in development.</p>
-                        </div>
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>WordPress development &amp; administration</h3></div>
-                            <p>Pole Global Marketing (poleglobalmarketing.co) · Avion Partners (avion.com.ng) ·
-                               Citadel Nutrition Consult (citadelnutritionconsult.com) ·
-                               Dietitian Michelle (dietitianmichelle.com) ·
-                               CNC Smart Food (cncsmartfood.com, e-commerce).</p>
+                        <h2>Websites</h2>
+                        <div class="cv-body">
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Custom development</h3></div>
+                                <p><strong>ALVA Partners</strong> (alvapartners.com.ng) — designed and built in
+                                   HTML, CSS and JavaScript. <strong>ADWOL</strong> — full redesign and
+                                   restructure, in development.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>WordPress development &amp; administration</h3></div>
+                                <p>Pole Global Marketing (poleglobalmarketing.co) · Avion Partners (avion.com.ng) ·
+                                   Citadel Nutrition Consult (citadelnutritionconsult.com) ·
+                                   Dietitian Michelle (dietitianmichelle.com) ·
+                                   CNC Smart Food (cncsmartfood.com, e-commerce).</p>
+                            </div>
                         </div>
                     </section>
 
                     <!-- ===== SKILLS ===== -->
                     <section class="cv-section">
-                        <h2>Technical Skills</h2>
-                        <div class="cv-cols">
+                        <h2>Technical skills</h2>
+                        <div class="cv-body cv-cols">
                             <div>
-                                <h4>Programming</h4>
+                                <h3>Programming</h3>
                                 <p>HTML5 · CSS3 · JavaScript · Python · Google Apps Script</p>
                             </div>
                             <div>
-                                <h4>Web technologies</h4>
+                                <h3>Web technologies</h3>
                                 <p>WordPress · Responsive web design · REST APIs · JSON</p>
                             </div>
                             <div>
-                                <h4>Enterprise tools</h4>
+                                <h3>Enterprise tools</h3>
                                 <p>Google Workspace · Microsoft Office · Google Sheets &amp; Forms ·
                                    Postman · Git · GitHub · Visual Studio Code</p>
                             </div>
                             <div>
-                                <h4>AI-assisted development</h4>
+                                <h3>AI-assisted development</h3>
                                 <p>ChatGPT · Claude Code · DeepSeek</p>
                             </div>
                             <div>
-                                <h4>Enterprise systems</h4>
+                                <h3>Enterprise systems</h3>
                                 <p>Blackboard Learn LMS support · REST API testing · User provisioning ·
                                    Technical documentation</p>
                             </div>
                             <div>
-                                <h4>Programme &amp; operations</h4>
+                                <h3>Programme &amp; operations</h3>
                                 <p>Programme coordination · Operations management · Capacity building ·
                                    Adult learning facilitation · Stakeholder engagement · Reporting</p>
                             </div>
@@ -301,59 +300,65 @@
                     <!-- ===== EDUCATION ===== -->
                     <section class="cv-section">
                         <h2>Education</h2>
-                        <div class="cv-entry">
-                            <div class="cv-entry-top">
-                                <h3>M.Sc. Conflict Management &amp; Peace Studies</h3>
-                                <span class="cv-date">Awaiting final result</span>
+                        <div class="cv-body">
+                            <div class="cv-entry">
+                                <div class="cv-entry-top">
+                                    <h3>M.Sc. Conflict Management &amp; Peace Studies</h3>
+                                    <span class="cv-date">Awaiting final result</span>
+                                </div>
+                                <p class="cv-org">University of Jos</p>
                             </div>
-                            <p class="cv-org">University of Jos</p>
-                        </div>
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>B.Sc. Sociology</h3></div>
-                            <p class="cv-org">University of Jos</p>
-                        </div>
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Diploma, Computer General Application</h3></div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>B.Sc. Sociology</h3></div>
+                                <p class="cv-org">University of Jos</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Diploma, Computer General Application</h3></div>
+                            </div>
                         </div>
                     </section>
 
                     <!-- ===== CERTIFICATIONS ===== -->
                     <section class="cv-section">
-                        <h2>Certifications &amp; Training</h2>
-                        <ul class="chips">
-                            <li>GIZ — Making Agriculture a Business (MAT)</li>
-                            <li>GIZ — Farmers Financial Cycle (FFC)</li>
-                            <li>GIZ — Organizational Development</li>
-                            <li>Digital Marketing for Africa (Code Plateau)</li>
-                            <li>Project Management (Code Plateau Academy)</li>
-                            <li>Trainers, Coaches and Consultants Consortium (TCCC)</li>
-                            <li>Knowledge Based Academy — Personal Development</li>
-                        </ul>
+                        <h2>Certifications</h2>
+                        <div class="cv-body">
+                            <ul class="chips">
+                                <li>GIZ — Making Agriculture a Business (MAT)</li>
+                                <li>GIZ — Farmers Financial Cycle (FFC)</li>
+                                <li>GIZ — Organizational Development</li>
+                                <li>Digital Marketing for Africa (Code Plateau)</li>
+                                <li>Project Management (Code Plateau Academy)</li>
+                                <li>Trainers, Coaches and Consultants Consortium (TCCC)</li>
+                                <li>Knowledge Based Academy — Personal Development</li>
+                            </ul>
+                        </div>
                     </section>
 
                     <!-- ===== LEADERSHIP ===== -->
                     <section class="cv-section">
-                        <h2>Leadership &amp; Volunteer Service</h2>
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Convener — Personal Development For All</h3></div>
-                            <p>A personal development platform; coaching and content on practical
-                               lifestyle and personal growth.</p>
-                        </div>
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Music Director</h3></div>
-                            <p class="cv-org">St. Finbarr Catholic Church, Rayfield, Jos</p>
-                            <p>Coordinating choir activities, directing the music ministry, mentoring
-                               choristers and organising liturgical music.</p>
-                        </div>
-                        <div class="cv-entry">
-                            <div class="cv-entry-top"><h3>Founder — Feed the Family</h3></div>
-                            <p>Community Christmas outreach providing food support to vulnerable families.</p>
+                        <h2>Leadership &amp; service</h2>
+                        <div class="cv-body">
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Convener — Personal Development For All</h3></div>
+                                <p>A personal development platform; coaching and content on practical
+                                   lifestyle and personal growth.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Music Director</h3></div>
+                                <p class="cv-org">St. Finbarr Catholic Church, Rayfield, Jos</p>
+                                <p>Coordinating choir activities, directing the music ministry, mentoring
+                                   choristers and organising liturgical music.</p>
+                            </div>
+                            <div class="cv-entry">
+                                <div class="cv-entry-top"><h3>Founder — Feed the Family</h3></div>
+                                <p>Community Christmas outreach providing food support to vulnerable families.</p>
+                            </div>
                         </div>
                     </section>
 
-                    <section class="cv-section" style="margin-bottom:0">
+                    <section class="cv-section">
                         <h2>References</h2>
-                        <p style="font-size:0.93rem; color:var(--text-dim)">Available on request.</p>
+                        <div class="cv-body"><p>Available on request.</p></div>
                     </section>
 
                 </article>
@@ -361,25 +366,35 @@
         </section>
     </main>
 
-    <footer class="no-print">
-        <div class="container">
-            <p class="muted">© <span id="year">2026</span> Gambo Cosmos Wulime. Built by hand.</p>
-            <div class="foot-links">
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+            <p class="eyebrow"><span class="n">→</span> Contact</p>
+            <h2 id="contact-title">Seen enough? <em>Let's talk.</em></h2>
+            <p class="contact-lead">References and certificate details are available on request.</p>
+            <a class="contact-email" href="mailto:talktogambocosmos@gmail.com">talktogambocosmos@gmail.com <span aria-hidden="true">↗</span></a>
+            <dl class="contact-meta">
+                <div><dt>Phone</dt><dd><a href="tel:+2349032566744">+234 903 256 6744</a></dd></div>
+                <div><dt>Based in</dt><dd>Abuja, FCT, Nigeria</dd></div>
+                <div><dt>Elsewhere</dt><dd><a href="https://github.com/sbachgambo" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/cosmos-wulime-84ba32373" target="_blank" rel="noopener">LinkedIn</a></dd></div>
+            </dl>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="wrap">
+            <p>© <span data-year>2026</span> Gambo Cosmos Wulime</p>
+            <nav aria-label="Footer">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="experience.html">Experience</a>
                 <a href="projects.html">Projects</a>
-                <a href="https://github.com/sbachgambo" target="_blank" rel="noopener">GitHub</a>
-            </div>
+                <a href="education.html">Education</a>
+                <a href="#top">Back to top ↑</a>
+            </nav>
         </div>
     </footer>
 
     <script src="main.js"></script>
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-        document.getElementById('download-cv').addEventListener('click', function () {
-            window.print();
-        });
-    </script>
 </body>
 </html>

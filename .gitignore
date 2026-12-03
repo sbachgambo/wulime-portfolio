@@ -6,7 +6,7 @@
 # internal or Apps Script URLs.
 #
 # The published versions in images/ are the cropped and redacted ones —
-# site-*.png and sys-*.png. Only those are committed.
+# site-*.webp and sys-*.webp. Only those are committed.
 #
 # Do not remove these entries without re-checking each file first. Anything
 # committed here stays in git history even after a later deletion.

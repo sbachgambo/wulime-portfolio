@@ -14,8 +14,15 @@ Hand-written HTML, CSS and vanilla JavaScript. No framework, no build step, no
 dependencies. Open `index.html` in a browser and it runs.
 
 - `style.css` — one stylesheet: design tokens, components, print styles
-- `main.js` — all motion, ~250 lines, no libraries
-- Google Fonts (Space Grotesk + Inter) are the only external request
+- `main.js` — menu, scroll reveal, project filters; ~110 lines, no libraries
+- Google Fonts (Instrument Serif, Geist, Geist Mono) are the only external request
+
+## Design
+
+An editorial "field ledger": warm paper (`#f4f1ea`), ink, and one laterite
+accent (`#a8361a`, the red earth of the Jos Plateau). Serif display type, mono
+for dates and metadata, hairline rules instead of cards. All text meets WCAG AA
+contrast; tokens and their ratios are at the top of `style.css`.
 
 ## Pages
 
@@ -30,17 +37,17 @@ dependencies. Open `index.html` in a browser and it runs.
 
 ## Motion
 
-Scroll reveal, word-by-word headline lift, typing role rotator, animated
-counters, cursor-tracked card spotlight, portrait tilt, self-drawing timeline,
-scroll progress bar, infinite marquee.
+One quiet fade-up as sections scroll into view, and small hover states on
+links and project thumbnails. Content is visible without JavaScript; the reveal
+only applies once a `js` class is set on `<html>`.
 
 All of it sits behind `prefers-reduced-motion: reduce` — with motion disabled the
 site is fully readable and every element renders in its final state.
 
 ## Images
 
-`images/` holds only the cropped and redacted screenshots — `site-*.png` for
-websites, `sys-*.png` for internal systems.
+`images/` holds only the cropped and redacted screenshots — `site-*.webp` for
+websites, `sys-*.webp` for internal systems.
 
 The raw captures are **deliberately gitignored**. Some contain client financial
 figures and live internal URLs, and git history is permanent. See `.gitignore`
