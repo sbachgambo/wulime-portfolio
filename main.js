@@ -101,6 +101,36 @@
         btn.addEventListener('click', function () { window.print(); });
     });
 
+    /* ---------- Contact: copy-email button (enhancement only) ---------- */
+    if (navigator.clipboard) {
+        document.querySelectorAll('.contact-email').forEach(function (link) {
+            var address = link.getAttribute('href').replace(/^mailto:/, '');
+            var row = document.createElement('div');
+            row.className = 'email-row';
+            link.parentNode.insertBefore(row, link);
+            row.appendChild(link);
+
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'copy';
+            btn.textContent = 'Copy email';
+            row.appendChild(btn);
+
+            var timer;
+            btn.addEventListener('click', function () {
+                navigator.clipboard.writeText(address).then(function () {
+                    btn.textContent = 'Copied ✓';
+                    btn.classList.add('done');
+                    clearTimeout(timer);
+                    timer = setTimeout(function () {
+                        btn.textContent = 'Copy email';
+                        btn.classList.remove('done');
+                    }, 2000);
+                });
+            });
+        });
+    }
+
     /* ---------- Footer year ---------- */
     document.querySelectorAll('[data-year]').forEach(function (el) {
         el.textContent = new Date().getFullYear();

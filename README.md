@@ -14,15 +14,16 @@ Hand-written HTML, CSS and vanilla JavaScript. No framework, no build step, no
 dependencies. Open `index.html` in a browser and it runs.
 
 - `style.css` — one stylesheet: design tokens, components, print styles
-- `main.js` — menu, scroll reveal, project filters; ~110 lines, no libraries
-- Google Fonts (Instrument Serif, Geist, Geist Mono) are the only external request
+- `main.js` — menu, scroll reveal, project filters, copy-email; ~140 lines, no libraries
+- Google Fonts (Geist, Geist Mono) are the only external request
 
 ## Design
 
-An editorial "field ledger": warm paper (`#f4f1ea`), ink, and one laterite
-accent (`#a8361a`, the red earth of the Jos Plateau). Serif display type, mono
-for dates and metadata, hairline rules instead of cards. All text meets WCAG AA
-contrast; tokens and their ratios are at the top of `style.css`.
+Modern product UI: zinc-black base (`#09090b`), one electric-lime accent
+(`#c8f03c`), Geist + Geist Mono, hairline borders, bento cards and dot grids.
+Project screenshots sit in browser-window frames; the home page includes a
+small diagram of how the systems are wired. All text meets WCAG AA contrast;
+tokens and their ratios are at the top of `style.css`.
 
 ## Pages
 
